@@ -1,0 +1,9 @@
+
+th, td{
+        padding: 8px 12px;
+        border: 1px solid #add;
+}
+
+table {
+    border-collapse: collapse;
+}
