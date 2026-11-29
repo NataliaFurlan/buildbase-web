@@ -7,6 +7,23 @@
 </head>
 <body>
 
+<h1>Produtos</h1>
+
+<form id=form-produto>
+    <label for="nome">Nome</label>
+    <input id=nome type="text" required>
+
+    <label for="unidade">Unidade</label>
+    <input id=unidade type="text" required>
+
+    <label for="preco">Preço</label>
+    <input id=preco type="number" min="0.01" step="0.01" required>
+
+    <button type="submit">Adicionar produto</button>
+
+</form>
+
+
 <table>
     <thead>
     <tr>
@@ -17,16 +34,16 @@
     </thead>
 
     <tbody id="lista-produtos">
-<!--    <tr>-->
-<!--        <td>Cimento II</td>-->
-<!--        <td>Saco de 50 kg</td>-->
-<!--        <td>R$ 32,90</td>-->
-<!--    </tr>-->
-<!--    <tr>-->
-<!--        <td>Piso cerâmico 60 x 60 cm</td>-->
-<!--        <td>m2</td>-->
-<!--        <td>R$ 49,90</td>-->
-<!--    </tr>-->
+    <!--    <tr>-->
+    <!--        <td>Cimento II</td>-->
+    <!--        <td>Saco de 50 kg</td>-->
+    <!--        <td>R$ 32,90</td>-->
+    <!--    </tr>-->
+    <!--    <tr>-->
+    <!--        <td>Piso cerâmico 60 x 60 cm</td>-->
+    <!--        <td>m2</td>-->
+    <!--        <td>R$ 49,90</td>-->
+    <!--    </tr>-->
     </tbody>
 </table>
 
